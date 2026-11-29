@@ -14,21 +14,20 @@ SMODS.Blind {
     if blind.disabled then return end
 
     if context.setting_blind then
-      for i, v in ipairs(G.handlist) do
-        if not blind.effect.hand_map[v] and i ~= #G.handlist then -- second condition helps if you have an odd number of hands
-          local temp
-          repeat temp = pseudorandom_element(G.handlist, "paperback_painting")
-          until not blind.effect.hand_map[temp] and temp ~= v
-
-          blind.effect.hand_map[v] = temp
-          blind.effect.hand_map[temp] = v
-        end
+      local hands = SMODS.shallow_copy(G.handlist)
+      while #hands > 1 do
+        local t1, i1 = pseudorandom_element(hands, "paperback_quiz")
+        table.remove(hands, i1)
+        local t2, i2 = pseudorandom_element(hands, "paperback_quiz")
+        table.remove(hands, i2)
+        blind.effect.hand_map[t1] = t2
+        blind.effect.hand_map[t2] = t1
       end
     end
 
-    if context.modify_hand then
+    if context.modify_hand and blind.effect.hand_map[context.scoring_name] then
       blind.triggered = true
-      local hand = blind.effect.hand_map[context.scoring_name] or context.scoring_name
+      local hand = blind.effect.hand_map[context.scoring_name]
       hand_chips = mod_chips(G.GAME.hands[hand].chips)
       mult = mod_mult(G.GAME.hands[hand].mult)
       update_hand_text({ sound = 'chips2', modded = true }, { chips = hand_chips, mult = mult })
