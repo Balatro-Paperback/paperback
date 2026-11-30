@@ -19,7 +19,7 @@ return { -- Español
           "{C:paperback_crowns}Coronas{} y {C:paperback_stars}Estrellas"
         },
         unlock = {
-          "Play a {C:attention}Spectrum{}"
+          "Juega un {C:attention}Espectro{}"
         }
       },
       b_paperback_silver = {
@@ -233,6 +233,194 @@ return { -- Español
           'Debes anotar una',
           'carta mejorada',
         }
+      },
+      bl_paperback_alphabet = {
+        name = "El Alfabeto",
+        text = {
+          "Las cartas con letra",
+          "son debilitadas",
+          "{s:0.8}(As, Rey, Reina, Jota)",
+        },
+      },
+      bl_paperback_bellcurve = {
+        name = "La Curva de Bell",
+        text = {
+          "El exceso de puntuación de esta",
+          "Apuesta se añade a esta Ciega",
+        },
+      },
+      bl_paperback_claw = {
+        name = "La Garra",
+        text = {
+          "Todas las categorías impares",
+          "son debilitadas",
+        },
+      },
+      bl_paperback_door = {
+        name = "La Puerta",
+        text = {
+          "La mano jugada debe contener",
+          "la primera mano de póker jugada",
+        },
+      },
+      bl_paperback_electric = {
+        name = "El Eléctrico",
+        text = {
+          "La mano jugada debe contener",
+          "una carta mejorada",
+        },
+      },
+      bl_paperback_finger = {
+        name = "El Dedo",
+        text = {
+          "Las Coronas",
+          "son debilitadas",
+        },
+      },
+      bl_paperback_guild = {
+        name = "El Gremio",
+        text = {
+          "Al jugar la mano, pierdes",
+          "$1 por cada Comodín",
+        },
+      },
+      bl_paperback_hunger = {
+        name = "El Hambre",
+        text = {
+          "Los Comodines de Comida",
+          "son debilitados",
+        },
+      },
+      bl_paperback_index = {
+        name = "El Índice",
+        text = {
+          "Los descartes deben",
+          "contener 5 cartas",
+        },
+      },
+      bl_paperback_joker = {
+        name = "El Comodín",
+        text = {
+          "Todos los Comodines son",
+          "debilitados hasta que se juegue",
+          "una carta de figura",
+        },
+      },
+      bl_paperback_knight = {
+        name = "El Caballero",
+        text = {
+          "Los palos claros",
+          "son debilitados",
+        },
+      },
+      bl_paperback_lingering = {
+        name = "El Persistente",
+        text = {
+          "#1# de #2# cartas descartadas",
+          "vuelven a la mano",
+        },
+      },
+      bl_paperback_mistake = {
+        name = "El Error",
+        text = {
+          "Prob. de #1# en #2# de debilitar",
+          "un Comodín al descartar",
+        },
+      },
+      bl_paperback_noxious = {
+        name = "El Tóxico",
+        text = {
+          "Todas las cartas de figura",
+          "jugadas son destruidas",
+        },
+      },
+      bl_paperback_origin = {
+        name = "El Origen",
+        text = {
+          "El Comodín del extremo",
+          "izquierdo es debilitado",
+        },
+      },
+      bl_paperback_painting = {
+        name = "La Pintura",
+        text = {
+          "La mano debe contener",
+          "al menos 4 palos diferentes",
+        },
+      },
+      bl_paperback_quiz = {
+        name = "El Examen",
+        text = {
+          "Las manos de póker intercambian",
+          "sus Fichas y Multi base",
+          "con otra mano",
+        },
+      },
+      bl_paperback_reaping = {
+        name = "La Cosecha",
+        text = {
+          "Todas las categorías jugadas",
+          "durante {C:attention}La Siembra{}",
+          "son debilitadas",
+        },
+      },
+      bl_paperback_sowing = {
+        name = "La Siembra",
+        text = {
+          "Cosecharás",
+          "lo que siembras...",
+        },
+      },
+      bl_paperback_taboo = {
+        name = "El Tabú",
+        text = {
+          "No puedes jugar",
+          "manos secretas",
+        },
+      },
+      bl_paperback_unit = {
+        name = "La Unidad",
+        text = {
+          "Las categorías primas",
+          "son debilitadas",
+        },
+      },
+      bl_paperback_vice = {
+        name = "El Vicio",
+        text = {
+          "Las cartas jugadas en",
+          "la primera #1#",
+          "son debilitadas",
+        },
+      },
+      bl_paperback_wish = {
+        name = "El Deseo",
+        text = {
+          "La mano debe contener",
+          "#1#",
+        },
+      },
+      bl_paperback_xray = {
+        name = "La Radiografía",
+        text = {
+          "Las categorías descartadas",
+          "se sacan boca abajo",
+          "por el resto de la Ciega",
+        },
+      },
+      bl_paperback_year = {
+        name = "El Año",
+        text = {
+          "+0.2x al tamaño de la Ciega",
+          "por cada $5 que poseas",
+        },
+      },
+      bl_paperback_zealot = {
+        name = "El Fanático",
+        text = {
+          "Les Estrellas",
+          "son debilitadas",
+        },
       },
     },
     Joker = {
@@ -5009,6 +5197,79 @@ return { -- Español
           "Desactiva la",
           "{C:attention}Ciega Jefe"
         }
+      },
+      tag_paperback_tag = {
+        name = "Etiqueta Etiqueta",
+        text = {
+          "Otorga bonificaciones",
+          "al azar a {C:attention}5{} cartas",
+          "al azar en la {C:attention}siguiente{}",
+          "{C:attention}mano sacada{}"
+        }
+      },
+      tag_paperback_enkephalin = {
+        name = "Etiqueta de Enkephalin",
+        text = {
+          "Otorga un {C:paperback_ego_gift}Paquete",
+          "{C:paperback_ego_gift}de Extracción E.G.O.{} gratis"
+        }
+      },
+      tag_paperback_seraphim = {
+        name = "Etiqueta de Serafín",
+        text = {
+          "Duplica los {C:gold}pagos{} al final de",
+          "las siguientes {C:attention}#1# ronda#2#"
+        }
+      },
+      tag_paperback_augury = {
+        name = "Etiqueta de Augurio",
+        text = {
+          "Crea {C:attention}2 copias{} de una",
+          "carta de {C:paperback_minor_arcana}Arcana Menor{}",
+          "de tu {C:attention}elección{}",
+          "{C:inactive}(No requiere espacio)"
+        }
+      },
+      tag_paperback_heterochromia = {
+        name = "Etiqueta de Heterocromía",
+        text = {
+          "Otorga edición {C:dark_edition}Dicromática{}",
+          "a los {C:attention}Comodines{} sin edición",
+          "del {C:attention}extremo izquierdo{} y {C:attention}derecho{}"
+        }
+      },
+      tag_paperback_triple_threat = {
+        name = "Etiqueta de Triple Amenaza",
+        text = {
+          "Al seleccionar la {C:attention}Ciega Jefe{},",
+          "{C:attention}triplica{} su puntuación",
+          "requerida y ganas {C:money}$#1#",
+        }
+      },
+      tag_paperback_shattering = {
+        name = "Etiqueta Aniquiladora",
+        text = {
+          "Desactiva la {C:attention}Ciega Jefe{}",
+          "y su {C:blind}puntuación requerida{}",
+          "es igual a 1"
+        }
+      },
+      tag_paperback_marked = {
+        name = "Etiqueta Marcada",
+        text = {
+          "Otorga entre {C:attention}1 y 3{}",
+          "bonificaciones al azar a",
+          "{C:attention}todas{} las cartas en la",
+          "{C:attention}siguiente mano sacada{}"
+        }
+      },
+      tag_paperback_meltdown = {
+        name = "Etiqueta de Fusión",
+        text = {
+          "{C:paperback_ego_gift}Corroe{} todos los {C:paperback_ego_gift}Regalos E.G.O.{}",
+          "y luego crea {C:attention}3{}",
+          "{C:paperback_ego_gift}Regalos E.G.O.{} {C:dark_edition}Negativos{} al azar"
+        }
       }
     },
     Planet = {
@@ -6045,6 +6306,10 @@ return { -- Español
       paperback_dev_scruby = 'S_C_R_U_B_Y',
       paperback_dev_larantula = 'Larantula',
       paperback_dev_ari = 'ari',
+      paperback_electric_debuff = "Debe contener una carta mejorada",
+      paperback_mistake_debuff = "¡Ups!",
+      paperback_painting_debuff = "Debe contener al menos 4 palos diferentes",
+      paperback_seraphim_cashout = "Bendición Serafínica",
     },
     v_dictionary = {
       paperback_a_discards = "+#1# Descarte",
@@ -6061,6 +6326,7 @@ return { -- Español
       paperback_a_plus_consumable_slot = "+#1# Ranuras de Consumible",
       paperback_a_minus_consumable_slot = "-#1# Ranuras de Consumible",
       paperback_a_ante = "#1# Ante",
+      paperback_door_debuff = "Debe contener un #1#",
     },
     ranks = {
       paperback_Apostle = 'Apóstol',
